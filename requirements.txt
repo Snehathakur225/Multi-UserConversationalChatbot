@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+langgraph
+gradio
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+python-dotenv
